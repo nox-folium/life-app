@@ -192,6 +192,8 @@ function ouenHyouji(){
     let message = "";
     // 達成率に合わせてコメント表示
     if(total>0){
+        message="2";
+    }else{
     if(rate === 0){ // 0%
         message = "まずは1つだけクリアして、0%から抜け出してみませんか？ ";
     }else if(rate <30){ //1~29%
@@ -205,8 +207,6 @@ function ouenHyouji(){
     }else{ // 100%
         message ="完全達成おめでとうございます！今日の頑張りは本当に素晴らしいです。";
     }
-    }else{
-        message="今日の予定を入力してみましょう！";
     }
     // HTMLとして表示
     ouen.innerHTML = `
